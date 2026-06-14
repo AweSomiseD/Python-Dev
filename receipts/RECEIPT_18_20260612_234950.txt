@@ -1,0 +1,27 @@
+================================================
+                      PERFECT BITES             
+================================================
+        Fast-Food Restaurant
+------------------------------------------------
+Order #: 18
+Date: 12-06-2026 11:49 PM
+Customer: Kashif
+Phone: 03229655247
+Address: Kala Gujran Jhelum
+------------------------------------------------
+Item                    Qty    Price     Total
+------------------------------------------------
+Mountain Dew           3   Rs  70.0   Rs  210.0
+Special Shawarma       2   Rs 350.0   Rs  700.0
+Zinger Burger          4   Rs 350.0   Rs 1400.0
+Supreme Special (L)    2   Rs 1250.0   Rs 2500.0
+Large Fries            2   Rs 250.0   Rs  500.0
+Aloo Paratha           2   Rs 120.0   Rs  240.0
+Pepsi                  3   Rs  60.0   Rs  180.0
+👨‍👩‍👧‍👦 Family Deal    1   Rs 2500.0   Rs 2500.0
+------------------------------------------------
+TOTAL                                Rs   8230.0
+================================================
+      Thank You For Your Order!
+           Visit Again! ❤️
+================================================
